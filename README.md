@@ -2,6 +2,16 @@
 
 用可复现的 Python 实验研究优化算法。每个实验从一个数学问题出发，给出推导、可运行的代码和自动化测试。
 
+## 实验 04 · Rosenbrock 函数的非凸谷地
+
+![不同步长的目标函数与梯度范数](assets/rosenbrock_rates.png)
+
+步长从 0.00199 增加到 0.002，为什么临近最优点时反而出现振荡？从 Hessian 推导局部稳定条件，再用七组固定步长检验。
+
+[中文推导和实验](lesson_04.md) · [等高线与三维曲面](assets/rosenbrock_valley.png) · [实验代码](experiment_04.py) · [结果 CSV](assets/rosenbrock.csv)
+
+在项目根目录运行 `.\.venv\Scripts\python.exe experiment_04.py` 重新生成两张图和数据表。
+
 ## 实验 03 · 为什么轨迹折返，函数值仍然下降？
 
 ![梯度下降迭代轨迹及函数值](assets/descent.gif)
