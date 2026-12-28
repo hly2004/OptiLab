@@ -2,6 +2,16 @@
 
 用可复现的 Python 实验研究优化算法。每个实验从一个数学问题出发，给出推导、可运行的代码和自动化测试。
 
+## 实验 03 · 为什么轨迹折返，函数值仍然下降？
+
+![梯度下降迭代轨迹及函数值](assets/descent.gif)
+
+对 $f(x,y)=x^2+4y^2$ 取步长 0.2，纵坐标每一步都会变号，函数值却每次都缩小到原来的 36%。
+
+[中文教程](lesson_03.md) · [二维等高线](assets/contours.png) · [三维曲面](assets/surface.png) · [可视化源码](visualize.py)
+
+按下方说明安装或更新依赖后，运行 `.\.venv\Scripts\python.exe visualize.py` 即可生成全部图像。
+
 ## 实验 01 · 步长越大，下降越快吗？
 
 对 $f(x)=x^\top x$，梯度为 $2x$。做一步梯度下降可得
@@ -22,7 +32,7 @@ $$x_1=(1-2\alpha)x_0,\qquad f(x_1)=(1-2\alpha)^2 f(x_0).$$
 
 ## 在 Windows 上运行
 
-在项目根目录打开 PowerShell。第一次从 GitHub 克隆后，用 Python 3.12 建立独立环境并安装依赖。已有配置好的 `.venv` 时跳过这两行。
+在项目根目录打开 PowerShell。第一次从 GitHub 克隆后，用 Python 3.12 建立独立环境并安装依赖。已有 `.venv` 时只需执行第二行更新依赖。
 
 ```powershell
 py -3.12 -m venv .venv
