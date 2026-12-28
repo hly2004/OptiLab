@@ -7,9 +7,12 @@ def sphere(x):
     return float(x @ x)
 
 
+def sphere_grad(x):
+    return 2 * x
+
+
 def step(x, alpha):
-    gradient = 2 * x
-    return x - alpha * gradient
+    return x - alpha * sphere_grad(x)
 
 
 if __name__ == "__main__":
